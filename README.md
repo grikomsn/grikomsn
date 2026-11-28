@@ -2,12 +2,14 @@
 
 ### Hey there, I’m Griko.
 
-I make useful, fast, and friendly things. I lead engineering at [Wayfindr](https://wayfindr.io) and teach new developers at [Purwadhika](https://purwadhika.com). I also make developer tools for humans, and lately for AI agents too. I live in Tangerang, Indonesia.
+I make useful, fast, and friendly things. I lead engineering at [Wayfindr](https://wayfindr.io) and teach new developers at [Purwadhika](https://purwadhika.com). I also make developer tools and small apps, for humans and lately for AI agents too. I live in Tangerang, Indonesia.
 
-- **[Graz](https://github.com/graz-sh/graz)**: React hooks for the Cosmos ecosystem.
-- **[Copilot Chat bridges](https://marketplace.visualstudio.com/publishers/grikomsn)**: Nine VS Code extensions that add Codex, Grok, Ollama Cloud, OpenCode and other models to GitHub Copilot Chat.
-- **[use-tailwind-breakpoint](https://github.com/grikomsn/use-tailwind-breakpoint)**: React hooks that read breakpoints from your Tailwind CSS config, or from your own list.
+- **[NotNow](https://notnow.nibras.co)**: A Mac app that holds notification banners back from your cursor.
+- **[Mascotify](https://mascotify.nibras.co)**: A photo becomes a cartoon face with 16 moods.
 - **[r8ro](https://r8ro.app)**: Realtime retrospective boards and planning poker.
+- **[Graz](https://github.com/graz-sh/graz)**: React hooks for wallets, balances and transactions on Cosmos.
+- **[Copilot Chat bridges](https://marketplace.visualstudio.com/publishers/grikomsn)**: Nine VS Code extensions that add more models to Copilot Chat.
+- **[use-tailwind-breakpoint](https://github.com/grikomsn/use-tailwind-breakpoint)**: React hooks that read the breakpoints of Tailwind CSS.
 
 [nibras.co](https://nibras.co) · [Resume](https://nibras.co/resume) · [Book a call](https://nbr.st/cal) · [griko@nibras.co](mailto:griko@nibras.co)
 
