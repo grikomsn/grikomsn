@@ -9,7 +9,7 @@ I make useful, fast, and friendly things. I lead engineering at [Wayfindr](https
 - **[Mascotify](https://mascotify.fun)**: A photo becomes a cartoon face with 16 moods.
 - **[Copilot Chat bridges](https://marketplace.visualstudio.com/publishers/grikomsn)**: Nine VS Code extensions that add more models to Copilot Chat.
 
-[nibras.co](https://nibras.co) · [Resume](https://nibras.co/resume) · [Book a call](https://nbr.st/cal) · [griko@nibras.co](mailto:griko@nibras.co)
+[nibras.co](https://nibras.co) · [Resume](https://nibras.co/resume) · [Book a call](https://nibras.co/schedule) · [griko@nibras.co](mailto:griko@nibras.co)
 
 `npx grikomsn` shows my card in a terminal. [Run it in your browser.](https://grikomsn.github.io/grikomsn/)
 
